@@ -1,0 +1,11 @@
+CREATE TABLE CLIENTES_BASE (
+    id_cliente INT PRIMARY KEY,
+    nome VARCHAR(100),
+    cpf VARCHAR(14),
+    cidade VARCHAR(50)
+);
+
+INSERT INTO CLIENTES_BASE VALUES (1, 'Isabela Piazza', '111.222.333-44', 'Osasco');
+INSERT INTO CLIENTES_BASE VALUES (2, 'Rodrigo Melo', '222.333.444-55', 'São Paulo');
+INSERT INTO CLIENTES_BASE VALUES (3, 'Beatriz Santos', '333.444.555-66', 'Barueri');
+INSERT INTO CLIENTES_BASE VALUES (4, 'Gabriel Almeida', '444.555.666-77', 'Osasco');
